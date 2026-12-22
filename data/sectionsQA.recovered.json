@@ -1,0 +1,738 @@
+[
+  {
+    "question": "Who makes up the National Commission?",
+    "answer": "According to Chapter IV, Section 54 of the Consumer Protection Act, 2019, the National Commission consists of a President and at least four members, with the upper limit of members being determined as prescribed."
+  },
+  {
+    "question": "How many members are required in the National Commission?",
+    "answer": "As per Chapter IV, Section 54(b) of the Consumer Protection Act, 2019, the National Commission must have no fewer than four members, with the maximum number being prescribed by regulations."
+  },
+  {
+    "question": "Is there a specific head of the National Commission?",
+    "answer": "Chapter IV, Section 54(a) of the Consumer Protection Act, 2019 states that the National Commission is headed by a President."
+  },
+  {
+    "question": "Who decides the qualifications and other terms for the President and members of the National Commission?",
+    "answer": "According to Chapter IV, Section 55(1) of the Consumer Protection Act, 2019, the Central Government may, by notification, make rules regarding the qualifications, appointment, term of office, salaries and allowances, resignation, removal, and other terms and conditions of service for the President and members of the National Commission."
+  },
+  {
+    "question": "How long can the President and members of the National Commission serve?",
+    "answer": "As per Chapter IV, Section 55(1) of the Consumer Protection Act, 2019, the President and members can serve for a term as specified in the rules made by the Central Government, not exceeding five years from the date they assume office, and they are eligible for re-appointment."
+  },
+  {
+    "question": "Is there an age limit for the President and members of the National Commission?",
+    "answer": "Chapter IV, Section 55(1) of the Consumer Protection Act, 2019 states that the President shall not hold office after the age of seventy years, and other members shall not hold office after the age of sixty-seven years."
+  },
+  {
+    "question": "Does the Tribunal Reforms Act affect the terms of the President and members?",
+    "answer": "Yes, according to Chapter IV, Section 55(1A) of the Consumer Protection Act, 2019, the qualifications, appointment, term of office, salaries and allowances, resignation, and removal of the President and members appointed after the Tribunal Reforms Act, 2021, are governed by the provisions of that Act."
+  },
+  {
+    "question": "Can the salary or terms of service for the President or members be changed after their appointment?",
+    "answer": "As per Chapter IV, Section 55(2) of the Consumer Protection Act, 2019, neither the salary nor the terms and conditions of service for the President and members can be varied to their disadvantage after their appointment."
+  },
+  {
+    "question": "What happens to the President and members appointed before the new Act came into force?",
+    "answer": "According to Chapter IV, Section 56 of the Consumer Protection Act, 2019, the President and other members appointed before the commencement of Section 177 of the Finance Act, 2017, will continue to be governed by the provisions of the Consumer Protection Act, 1986, as if the new Act had not come into force."
+  },
+  {
+    "question": "Are the President and members appointed before 2017 affected by the Consumer Protection Act, 2019?",
+    "answer": "No, as per Chapter IV, Section 56 of the Consumer Protection Act, 2019, the President and other members appointed before the commencement of Section 177 of the Finance Act, 2017, are still governed by the Consumer Protection Act, 1986."
+  },
+  {
+    "question": "Which law applies to members appointed before the Finance Act, 2017 came into effect?",
+    "answer": "According to Chapter IV, Section 56 of the Consumer Protection Act, 2019, members appointed before the commencement of Section 177 of the Finance Act, 2017, are subject to the provisions of the Consumer Protection Act, 1986, as if the new 2019 Act had not come into force."
+  },
+  {
+    "question": "Who provides the officers and employees to assist the National Commission?",
+    "answer": "According to Chapter IV, Section 57(1) of the Consumer Protection Act, 2019, the Central Government, in consultation with the President of the National Commission, provides the necessary number of officers and employees to assist the National Commission in carrying out its functions."
+  },
+  {
+    "question": "Who supervises the officers and employees of the National Commission?",
+    "answer": "As per Chapter IV, Section 57(2) of the Consumer Protection Act, 2019, the officers and employees of the National Commission function under the general superintendence of the President of the National Commission."
+  },
+  {
+    "question": "How are the salaries and terms of service for the employees of the National Commission decided?",
+    "answer": "According to Chapter IV, Section 57(3) of the Consumer Protection Act, 2019, the salaries, allowances, and other terms and conditions of service for the officers and employees of the National Commission are prescribed by the Central Government."
+  },
+  {
+    "question": "What kind of complaints can the National Commission handle?",
+    "answer": "According to Chapter IV, Section 58(1)(a) of the Consumer Protection Act, 2019, the National Commission can entertain complaints where the value of the goods or services paid as consideration exceeds â‚¹10 crore. Additionally, the Central Government may prescribe a different value if necessary."
+  },
+  {
+    "question": "Can the National Commission hear complaints about unfair contracts?",
+    "answer": "Yes, as per Chapter IV, Section 58(1)(a)(ii) of the Consumer Protection Act, 2019, the National Commission can entertain complaints against unfair contracts where the value of goods or services paid as consideration exceeds â‚¹10 crore."
+  },
+  {
+    "question": "Can the National Commission hear appeals against orders of State Commissions?",
+    "answer": "Yes, under Chapter IV, Section 58(1)(a)(iii) of the Consumer Protection Act, 2019, the National Commission has jurisdiction to hear appeals against orders of any State Commission."
+  },
+  {
+    "question": "What can the National Commission do if a State Commission acts outside its jurisdiction?",
+    "answer": "As per Chapter IV, Section 58(1)(b) of the Consumer Protection Act, 2019, the National Commission can call for records and pass appropriate orders in any consumer dispute decided by a State Commission if it believes the State Commission has acted illegally, failed to exercise its jurisdiction, or exceeded its jurisdiction."
+  },
+  {
+    "question": "How are decisions made if members of a Bench in the National Commission disagree?",
+    "answer": "According to Chapter IV, Section 58(3) of the Consumer Protection Act, 2019, if members of a Bench disagree, the decision is made based on the majority opinion. If equally divided, the point of disagreement is referred to the President, who either decides the issue or refers it to other members. The final decision is based on the majority opinion of those who hear the case."
+  },
+  {
+    "question": "What procedures does the National Commission follow to handle complaints?",
+    "answer": "According to Chapter IV, Section 59(1) of the Consumer Protection Act, 2019, the National Commission follows the provisions related to complaints outlined in Sections 35, 36, 37, 38, and 39, with necessary modifications, for the disposal of complaints."
+  },
+  {
+    "question": "Can the National Commission declare terms of a contract unfair?",
+    "answer": "Yes, as per Chapter IV, Section 59(2) of the Consumer Protection Act, 2019, the National Commission has the power to declare any terms of a contract that are unfair to a consumer as null and void."
+  },
+  {
+    "question": "Can the National Commission review its own orders?",
+    "answer": "Yes, according to Chapter IV, Section 60 of the Consumer Protection Act, 2019, the National Commission has the power to review any of its orders if there is an error apparent on the face of the record. The review can be done either on its own motion or on an application made by any of the parties within thirty days of the order."
+  },
+  {
+    "question": "What can a party do if the National Commission passes an ex parte order?",
+    "answer": "As per Chapter IV, Section 61 of the Consumer Protection Act, 2019, if the National Commission passes an ex parte order, the aggrieved party can make an application to the Commission for setting aside such an order."
+  },
+  {
+    "question": "Can a case be transferred from one state to another by the National Commission?",
+    "answer": "Yes, according to Chapter IV, Section 62 of the Consumer Protection Act, 2019, the National Commission may, at any stage of the proceeding, transfer any complaint from one District Commission to another in a different state or from one State Commission to another, either on the application of the complainant or on its own motion, if it is in the interest of justice."
+  },
+  {
+    "question": "What happens if the President of the National Commission is absent?",
+    "answer": "According to Chapter IV, Section 63 of the Consumer Protection Act, 2019, if the office of the President of the National Commission is vacant or the President is unable to perform their duties, the senior-most member of the National Commission will perform the duties. If a retired Judge of a High Court or a Judicial Member is present, the senior-most among them will preside over the National Commission in the President's absence."
+  },
+  {
+    "question": "Does a vacancy in the Commission affect the validity of its orders?",
+    "answer": "No, as per Chapter IV, Section 64 of the Consumer Protection Act, 2019, any act or proceeding of the District Commission, State Commission, or National Commission will not be invalidated just because there is a vacancy among its members or due to a defect in the constitution of the Commission."
+  },
+  {
+    "question": "How are notices served according to this Act?",
+    "answer": "Notices that need to be served under this Act can be delivered by hand or sent through registered post to the opposite party or the complainant. They can also be sent via speed post, approved courier services, or even electronically. So, there are multiple ways to make sure everyone gets the notice! What if I want to send a notice quicklyâ€”can I just use email? Is it necessary to use registered post for sending notices, or can I just hand it over? Can the notice be sent to my workplace instead of my home address?"
+  },
+  {
+    "question": "Can I serve a notice to an online service provider?",
+    "answer": "Yes! If the notice is meant for an electronic service provider, it can be served to the address they provide on their platform. They must also have a nodal officer to handle such notices. This makes it easier for online businesses to receive important documents! How does the electronic service provider handle notices sent to them? Is there a specific format I need to follow when sending a notice to an online service provider? What happens if the online service provider doesnâ€™t have a nodal officer?"
+  },
+  {
+    "question": "What if the opposite party refuses to accept the notice?",
+    "answer": "If the opposite party refuses to take delivery of the notice or it gets returned, the Commission will still consider the notice as served. This means that even if they didnâ€™t accept it, youâ€™re still good to go! Basically, it's all about making sure the notice gets through somehow. What if I get a notification that the notice was refusedâ€”does that count? Is there a specific time frame for the opposite party to respond after getting the notice? What if the notice goes missing in transit?"
+  },
+  {
+    "question": "How does the Act define sufficient service of notice?",
+    "answer": "A notice is considered sufficiently served if itâ€™s sent to the place where the opposite party does business or the home address of the complainant. So, as long as itâ€™s sent to the right place, it counts! This helps to make sure that notices reach people where theyâ€™re supposed to. Can I change the address where I want the notice to be sent? What if the business address of the opposite party changes? Do I need to notify the Commission if my address changes before a notice is served?"
+  },
+  {
+    "question": "What can the National or State Commission do if they think a case is important for consumers?",
+    "answer": "According to Chapter IV, Section 66 of the Consumer Protection Act, 2019, if the National Commission or the State Commission believes that a case involves the larger interest of consumers, they may direct any individual, organization, or expert to assist them in the matter."
+  },
+  {
+    "question": "Who can the National or State Commission call for help in a case?",
+    "answer": "As per Chapter IV, Section 66 of the Consumer Protection Act, 2019, the National Commission or the State Commission can direct any individual, organization, or expert to assist them when they find a case important for consumer interests."
+  },
+  {
+    "question": "How does the Commission decide if they need expert help?",
+    "answer": "Chapter IV, Section 66 of the Consumer Protection Act, 2019 states that the National or State Commission can decide to involve experts based on an application by a complainant or their own opinion that the case involves the larger interest of consumers."
+  },
+  {
+    "question": "What can someone do if they're unhappy with an order from the National Commission?",
+    "answer": "According to Chapter IV, Section 67 of the Consumer Protection Act, 2019, any person aggrieved by an order made by the National Commission may appeal against that order to the Supreme Court within thirty days from the date of the order."
+  },
+  {
+    "question": "What if someone misses the thirty-day deadline to appeal?",
+    "answer": "As per Chapter IV, Section 67 of the Consumer Protection Act, 2019, the Supreme Court may still entertain an appeal after the thirty-day period if it is satisfied that there was sufficient cause for not filing the appeal within that timeframe."
+  },
+  {
+    "question": "Is there any requirement for someone appealing an order related to a payment?",
+    "answer": "Chapter IV, Section 67 of the Consumer Protection Act, 2019 states that no appeal shall be entertained by the Supreme Court from a person required to pay any amount in terms of a National Commission order unless that person has deposited fifty percent of that amount in a prescribed manner."
+  },
+  {
+    "question": "How long does someone have to appeal to the Supreme Court?",
+    "answer": "According to Chapter IV, Section 67 of the Consumer Protection Act, 2019, a person has thirty days from the date of the order of the National Commission to file an appeal to the Supreme Court."
+  },
+  {
+    "question": "What happens if I don't pay the required amount before appealing?",
+    "answer": "As per Chapter IV, Section 67 of the Consumer Protection Act, 2019, if a person required to pay any amount as per the National Commission's order does not deposit fifty percent of that amount, the Supreme Court will not entertain their appeal."
+  },
+  {
+    "question": "What happens to an order from the District or State Commission if no one appeals it?",
+    "answer": "According to Chapter IV, Section 68 of the Consumer Protection Act, 2019, every order of a District Commission, State Commission, or National Commission shall be final if no appeal has been preferred against such order under the provisions of this Act."
+  },
+  {
+    "question": "Is there any way to challenge an order from the Commission?",
+    "answer": "As per Chapter IV, Section 68 of the Consumer Protection Act, 2019, if no appeal is made against an order of the District, State, or National Commission, that order becomes final."
+  },
+  {
+    "question": "Can I change my mind after the Commission issues an order?",
+    "answer": "Chapter IV, Section 68 of the Consumer Protection Act, 2019 states that once an order is made by the District Commission, State Commission, or National Commission, it will be final unless an appeal is filed against it."
+  },
+  {
+    "question": "What does 'final' mean in the context of Commission orders?",
+    "answer": "In Chapter IV, Section 68 of the Consumer Protection Act, 2019, 'final' means that the order of the District Commission, State Commission, or National Commission cannot be challenged or changed if no appeal has been preferred."
+  },
+  {
+    "question": "How long do I have to file a complaint with the Commission?",
+    "answer": "According to Chapter IV, Section 69 of the Consumer Protection Act, 2019, a complaint must be filed within two years from the date on which the cause of action has arisen."
+  },
+  {
+    "question": "What if I miss the two-year deadline to file my complaint?",
+    "answer": "As per Chapter IV, Section 69 of the Consumer Protection Act, 2019, a complaint may still be entertained after the two-year period if the complainant can show sufficient cause for not filing it on time."
+  },
+  {
+    "question": "Do I need to explain why I'm filing late?",
+    "answer": "Yes, according to Chapter IV, Section 69 of the Consumer Protection Act, 2019, the District Commission, State Commission, or National Commission must record reasons for condoning any delay in filing a complaint beyond the two-year limitation."
+  },
+  {
+    "question": "What is the importance of the two-year limit for complaints?",
+    "answer": "The two-year limit specified in Chapter IV, Section 69 of the Consumer Protection Act, 2019, ensures that complaints are filed promptly, promoting timely resolution of consumer disputes."
+  },
+  {
+    "question": "What if I have a good reason for filing late?",
+    "answer": "According to Chapter IV, Section 69 of the Consumer Protection Act, 2019, if a complainant has sufficient cause for not filing within the two-year limit, the Commission may still entertain the complaint."
+  },
+  {
+    "question": "What does the National Commission do regarding State Commissions?",
+    "answer": "According to Chapter IV, Section 70 of the Consumer Protection Act, 2019, the National Commission has the authority to lay down standards for better protection of consumer interests and has administrative control over all State Commissions."
+  },
+  {
+    "question": "How does the National Commission monitor State Commissions?",
+    "answer": "Chapter IV, Section 70 of the Consumer Protection Act, 2019 states that the National Commission monitors the performance of State Commissions by calling for periodic returns regarding the institution, disposal, and pendency of cases."
+  },
+  {
+    "question": "Can the National Commission investigate issues related to State Commissions?",
+    "answer": "Yes, under Chapter IV, Section 70 of the Consumer Protection Act, 2019, the National Commission can investigate allegations against the President and members of a State Commission and submit inquiry reports to the concerned State Government."
+  },
+  {
+    "question": "What role does the National Commission have in standardizing procedures?",
+    "answer": "According to Chapter IV, Section 70 of the Consumer Protection Act, 2019, the National Commission issues instructions for the adoption of uniform procedures in hearings, including prior service of copies of documents and speedy grant of copies."
+  },
+  {
+    "question": "Does the National Commission have any oversight over District Commissions?",
+    "answer": "Yes, as per Chapter IV, Section 70 of the Consumer Protection Act, 2019, the National Commission oversees the functioning of State Commissions and can inspect District Commissions to ensure compliance with the Act's standards."
+  },
+  {
+    "question": "What happens if a State Commission needs to report its activities?",
+    "answer": "According to Chapter IV, Section 70 of the Consumer Protection Act, 2019, both the National Commission and State Commissions must periodically furnish information, including case pendency, to the Central Government and State Government as required."
+  },
+  {
+    "question": "How are orders from the District Commission, State Commission, and National Commission enforced?",
+    "answer": "According to Chapter IV, Section 71 of the Consumer Protection Act, 2019, every order made by a District Commission, State Commission, or National Commission is enforced in the same manner as a decree made by a Court in a suit."
+  },
+  {
+    "question": "What legal provisions apply to the enforcement of these orders?",
+    "answer": "Chapter IV, Section 71 of the Consumer Protection Act, 2019 states that the provisions of Order XXI of the First Schedule to the Code of Civil Procedure, 1908, apply to the enforcement of orders, with the modification that references to a decree are to be construed as references to the order made under this Act."
+  },
+  {
+    "question": "Can you explain how the enforcement process works?",
+    "answer": "As per Chapter IV, Section 71 of the Consumer Protection Act, 2019, the enforcement process for orders from the District, State, or National Commission operates similarly to a court decree, ensuring that these orders have the same legal effect as a court's ruling."
+  },
+  {
+    "question": "Do these commissions have the same enforcement power as courts?",
+    "answer": "Yes, according to Chapter IV, Section 71 of the Consumer Protection Act, 2019, the orders made by these commissions are enforced as if they were decrees made by a court, thus granting them similar enforcement power."
+  },
+  {
+    "question": "What happens if someone doesnâ€™t follow an order from these commissions?",
+    "answer": "Chapter IV, Section 71 of the Consumer Protection Act, 2019 implies that if someone fails to comply with an order from a District, State, or National Commission, the order can be enforced through legal channels similar to a court order."
+  },
+  {
+    "question": "What happens if someone doesnâ€™t follow an order from the commission?",
+    "answer": "According to Chapter IV, Section 72 of the Consumer Protection Act, 2019, anyone who fails to comply with an order made by the District, State, or National Commission can face imprisonment for at least one month, which may extend to three years, or a fine ranging from twenty-five thousand to one lakh rupees, or both."
+  },
+  {
+    "question": "Is there a specific penalty for not complying with these orders?",
+    "answer": "Yes, Chapter IV, Section 72 states that the penalty for non-compliance with an order from the District Commission, State Commission, or National Commission includes imprisonment and fines, with specific durations and amounts detailed in the law."
+  },
+  {
+    "question": "Do the commissions have the authority to impose penalties?",
+    "answer": "Yes, as per Chapter IV, Section 72 of the Consumer Protection Act, 2019, the District Commission, State Commission, and National Commission have the power of a Judicial Magistrate of the first class for the trial of offenses related to non-compliance."
+  },
+  {
+    "question": "How are non-compliance cases handled by the commissions?",
+    "answer": "Chapter IV, Section 72 specifies that offenses under non-compliance are tried summarily by the District, State, or National Commission, allowing for a faster resolution of such cases."
+  },
+  {
+    "question": "Can the commissions impose fines as a penalty?",
+    "answer": "Yes, under Chapter IV, Section 72 of the Consumer Protection Act, 2019, the commissions can impose fines as a penalty for non-compliance, with specified amounts ranging from twenty-five thousand to one lakh rupees."
+  },
+  {
+    "question": "Can I appeal if I disagree with an order under section 72?",
+    "answer": "Yes, according to Chapter IV, Section 73 of the Consumer Protection Act, 2019, you can appeal against an order passed under section 72. Appeals can be made from the District Commission to the State Commission, then to the National Commission, and finally to the Supreme Court."
+  },
+  {
+    "question": "What types of orders can be appealed under Section 73?",
+    "answer": "Orders passed under subsection (1) of Section 72 can be appealed. This includes: 1. Orders made by the District Commission to the State Commission. 2. Orders made by the State Commission to the National Commission. 3. Orders made by the National Commission to the Supreme Court. As per Section 73, these are the specific orders eligible for appeal."
+  },
+  {
+    "question": "Is there any court that can hear appeals from orders of District or State Commissions outside of Section 73?",
+    "answer": "No, except as provided in subsection (1) of Section 73, no appeals shall lie before any court from any order of a District Commission, State Commission, or National Commission. As stated in this section, only specified appeals are allowed."
+  },
+  {
+    "question": "What is the time limit for filing an appeal under Section 73?",
+    "answer": "An appeal must be preferred within a period of thirty days from the date of the order of the District Commission, State Commission, or National Commission. As per this section, adherence to this time limit is required."
+  },
+  {
+    "question": "Can an appeal be entertained after the thirty-day period?",
+    "answer": "Yes, the State Commission, National Commission, or Supreme Court may entertain an appeal after the expiry of thirty days if the appellant shows sufficient cause for not filing the appeal within that period. This is as stated in  Chapter IV,Section 73, which provides for extensions under certain circumstances."
+  },
+  {
+    "question": "How does Section 73 interact with the Code of Criminal Procedure, 1973?",
+    "answer": "according to Chapter IV,Section 73 explicitly states that, notwithstanding anything contained in the Code of Criminal Procedure, 1973, the specified appeals can be made under this section. As per this section, it clarifies the priority of its provisions over the Code."
+  },
+  {
+    "question": "What is the purpose of establishing a consumer mediation cell as per Section 74?",
+    "answer": "according to Chapter V,As per Section 74, the purpose of establishing a consumer mediation cell is to provide mediation services in consumer disputes. These cells will be attached to each District Commission and State Commission."
+  },
+  {
+    "question": "Who is responsible for establishing the consumer mediation cells at the State and Central levels?",
+    "answer": "according to Chapter V,As stated in Section 74, the State Government is responsible for establishing consumer mediation cells at the District and State levels. The Central Government is responsible for establishing cells attached to the National Commission and its regional Benches."
+  },
+  {
+    "question": "What are the key components that a consumer mediation cell must maintain?",
+    "answer": "according to Chapter V, According to Section 74, a consumer mediation cell must maintain the following: 1. A list of empanelled mediators. 2. A list of cases handled by the cell. 3. A record of proceedings. 4. Any other information specified by regulations."
+  },
+  {
+    "question": "What reporting obligations do consumer mediation cells have under Section 74?",
+    "answer": "according to Chapter V, As per Section 74, every consumer mediation cell is required to submit a quarterly report to the District Commission, State Commission, or National Commission to which it is attached."
+  },
+  {
+    "question": "What personnel are involved in a consumer mediation cell according to Section 74?",
+    "answer": "according to Chapter V, As stated in Section 74, a consumer mediation cell shall consist of such persons as may be prescribed by the regulations. This provision indicates flexibility in the composition of the mediation cells."
+  },
+  {
+    "question": "How is the panel of mediators prepared according to Section 75?",
+    "answer": "according to Chapter V, As per Section 75, the National Commission, State Commission, or District Commission shall prepare a panel of mediators based on the recommendation of a selection committee, which includes the President and a member of that Commission."
+  },
+  {
+    "question": "What qualifications and procedures are involved in the empanelment of mediators under Section 75?",
+    "answer": "according to Chapter V, As stated in Section 75, the qualifications and experience required for empanelment, along with the procedure for empanelment, training, fees, terms and conditions, code of conduct, and removal of mediators, shall be specified by regulations."
+  },
+  {
+    "question": "What is the validity period of the panel of mediators under Section 75?",
+    "answer": "according to Chapter V, As per Section 75, the panel of mediators is valid for a period of five years, and empanelled mediators are eligible for re-empanelment for another term under specified conditions."
+  },
+  {
+    "question": "Whatâ€™s the main job of the District Commission when picking mediators?",
+    "answer": "According to Chapter V, Section 76 of the Consumer Protection Act, 2019, the main job of the District Commission, State Commission, or National Commission is to consider the suitability of a mediator from the panel mentioned in Section 75 to effectively resolve the consumer dispute."
+  },
+  {
+    "question": "Can anyone be nominated as a mediator?",
+    "answer": "As per Chapter V, Section 76 of the Consumer Protection Act, 2019, not just anyone can be nominated as a mediator; the District Commission needs to assess the mediator's suitability for the specific consumer dispute."
+  },
+  {
+    "question": "What happens if a mediator is not suitable?",
+    "answer": "According to Chapter V, Section 76 of the Consumer Protection Act, 2019, if a mediator is found unsuitable, the District Commission, State Commission, or National Commission must select another person from the panel who is better suited for resolving the dispute."
+  },
+  {
+    "question": "Whatâ€™s the role of the panel of mediators?",
+    "answer": "As stated in Chapter V, Section 76 of the Consumer Protection Act, 2019, the panel of mediators provides a pool of qualified individuals from whom the District Commission can select based on their suitability to handle specific consumer disputes."
+  },
+  {
+    "question": "Does this section mention who makes up the panel of mediators?",
+    "answer": "Chapter V, Section 76 of the Consumer Protection Act, 2019 does not specify who makes up the panel of mediators; however, it highlights that the District Commission must consider their suitability when nominating them for dispute resolution."
+  },
+  {
+    "question": "What does a mediator have to share about themselves?",
+    "answer": "According to Chapter V, Section 77 of the Consumer Protection Act, 2019, a mediator must disclose any personal, professional, or financial interest in the outcome of the consumer dispute, any circumstances that may raise doubts about their independence or impartiality, and any other facts specified by regulations."
+  },
+  {
+    "question": "When can a mediator be replaced?",
+    "answer": "As per Chapter V, Section 78 of the Consumer Protection Act, 2019, the District Commission, State Commission, or National Commission can replace a mediator if they are satisfied with the information provided by the mediator or received from other parties and after hearing the mediator."
+  },
+  {
+    "question": "Where does mediation take place?",
+    "answer": "According to Chapter V, Section 79(1) of the Consumer Protection Act, 2019, mediation takes place in the consumer mediation cell attached to the District Commission, State Commission, or National Commission, as applicable."
+  },
+  {
+    "question": "What does the mediator consider during mediation?",
+    "answer": "As stated in Chapter V, Section 79(2) of the Consumer Protection Act, 2019, the mediator must consider the rights and obligations of the parties, any trade usages, circumstances leading to the dispute, and other relevant factors while guided by the principles of natural justice."
+  },
+  {
+    "question": "How should a mediator conduct the mediation?",
+    "answer": "Chapter V, Section 79(3) of the Consumer Protection Act, 2019 outlines that the nominated mediator shall conduct mediation within a specified time and manner as prescribed by regulations."
+  },
+  {
+    "question": "What happens if the parties reach an agreement during mediation?",
+    "answer": "As per Chapter V, Section 80(1) of the Consumer Protection Act, 2019, if an agreement is reached during mediation, the terms are put in writing and signed by the parties or their authorized representatives."
+  },
+  {
+    "question": "What does the mediator do after reaching a settlement?",
+    "answer": "According to Chapter V, Section 80(2) of the Consumer Protection Act, 2019, the mediator prepares a settlement report and sends the signed agreement along with this report to the concerned Commission."
+  },
+  {
+    "question": "What if no agreement is reached during mediation?",
+    "answer": "As stated in Chapter V, Section 80(3) of the Consumer Protection Act, 2019, if no agreement is reached within the specified time or the mediator believes a settlement isn't possible, they prepare a report and submit it to the concerned Commission."
+  },
+  {
+    "question": "How quickly does the Commission act after receiving a settlement report?",
+    "answer": "According to Chapter V, Section 81(1) of the Consumer Protection Act, 2019, the Commission must pass an order recording the settlement within seven days of receiving the settlement report and dispose of the matter accordingly."
+  },
+  {
+    "question": "What if only some issues are settled?",
+    "answer": "As per Chapter V, Section 81(2) of the Consumer Protection Act, 2019, if only some issues are settled, the Commission will record those settled issues and continue to hear the remaining ones."
+  },
+  {
+    "question": "What happens if mediation fails?",
+    "answer": "According to Chapter V, Section 81(3) of the Consumer Protection Act, 2019, if mediation fails, the Commission will continue to hear all issues involved in the consumer dispute."
+  },
+  {
+    "question": "Who can claim compensation under this Chapter?",
+    "answer": "As per Chapter VI, Section 82 of the Consumer Protection Act, 2019, any complainant can claim compensation for harm caused by a defective product, whether it was manufactured, serviced, or sold by someone."
+  },
+  {
+    "question": "What kind of harm does this Chapter cover?",
+    "answer": "According to Chapter VI, Section 82 of the Consumer Protection Act, 2019, this Chapter covers any harm caused by a defective product, meaning if a product causes injury or damage due to its defect, you can seek compensation."
+  },
+  {
+    "question": "Does this Chapter apply to all products?",
+    "answer": "Yes, as stated in Chapter VI, Section 82 of the Consumer Protection Act, 2019, this Chapter applies to any claim for compensation related to defective products, regardless of the type of product."
+  },
+  {
+    "question": "Who is responsible for the defective product?",
+    "answer": "According to Chapter VI, Section 82 of the Consumer Protection Act, 2019, the responsibility lies with the product manufacturer, service provider, or seller if a defective product causes harm."
+  },
+  {
+    "question": "What is a product liability action?",
+    "answer": "A product liability action, as per Chapter VI, Section 82 of the Consumer Protection Act, 2019, is a legal claim made by a complainant seeking compensation for harm caused by a defective product."
+  },
+  {
+    "question": "Whatâ€™s a product liability action?",
+    "answer": "As per Chapter VI, Section 83 of the Consumer Protection Act, 2019, a product liability action is when a complainant can take legal action against a product manufacturer, service provider, or seller for any harm caused by a defective product."
+  },
+  {
+    "question": "Who can file a product liability action?",
+    "answer": "According to Chapter VI, Section 83 of the Consumer Protection Act, 2019, any complainant who suffers harm from a defective product can file a product liability action against the responsible parties."
+  },
+  {
+    "question": "When is a product manufacturer liable?",
+    "answer": "As per Chapter VI, Section 84 of the Consumer Protection Act, 2019, a product manufacturer is liable if the product has a manufacturing defect, a design defect, doesn't meet manufacturing specifications, fails to conform to warranties, or lacks proper usage instructions."
+  },
+  {
+    "question": "Can a manufacturer avoid liability if they weren't negligent?",
+    "answer": "According to Chapter VI, Section 84 of the Consumer Protection Act, 2019, a product manufacturer can still be liable in a product liability action even if they prove they weren't negligent or fraudulent in making the warranty."
+  },
+  {
+    "question": "When is a product service provider held responsible?",
+    "answer": "As per Chapter VI, Section 85 of the Consumer Protection Act, 2019, a product service provider is liable if the service is faulty, thereâ€™s negligence, or if they fail to provide proper instructions or warnings."
+  },
+  {
+    "question": "What if a service doesn't match the warranty?",
+    "answer": "According to Chapter VI, Section 85 of the Consumer Protection Act, 2019, if a service doesnâ€™t conform to the express warranty or the terms of the contract, the product service provider can be held liable."
+  },
+  {
+    "question": "What if I buy a product and it's defective? Who's responsible?",
+    "answer": "As per Chapter VI, Section 86 of the Consumer Protection Act, 2019, a product seller can be held liable if they had control over the product's design, altered it, made false warranties, or didn't provide necessary warnings."
+  },
+  {
+    "question": "Can a product seller be held responsible if they don't know the manufacturer?",
+    "answer": "Yes, as stated in Chapter VI, Section 86 of the Consumer Protection Act, 2019, if the identity of the product's manufacturer is unknown and legal action can't be taken against them, the seller can be held liable."
+  },
+  {
+    "question": "When can't I sue a product seller for a defective product?",
+    "answer": "According to Chapter VI, Section 87 of the Consumer Protection Act, 2019, you cannot bring a product liability action against a seller if the product was misused, altered, or modified when the harm occurred."
+  },
+  {
+    "question": "Are manufacturers off the hook for not providing warnings in some situations?",
+    "answer": "Yes, as per Chapter VI, Section 87 of the Consumer Protection Act, 2019, manufacturers aren't liable if the product was intended for expert use, was sold as a component with adequate warnings, or if the user was under the influence during use."
+  },
+  {
+    "question": "What about obvious dangers? Do manufacturers have to warn about those?",
+    "answer": "According to Chapter VI, Section 87 of the Consumer Protection Act, 2019, manufacturers aren't liable for not warning about dangers that are obvious or commonly known to consumers."
+  },
+  {
+    "question": "When can a product seller be held responsible for a defective product?",
+    "answer": "As per Chapter VII, Section 86, a product seller who is not the manufacturer can be held liable if they had substantial control over the product's design, testing, or manufacturing, or if they modified the product and that caused harm."
+  },
+  {
+    "question": "What if the product seller just sold the product without any modifications?",
+    "answer": "As stated in Chapter VII, Section 86, even if the seller only sold the product, they can still be held liable if they failed to exercise reasonable care in maintaining it or didn't pass on the manufacturer's warnings."
+  },
+  {
+    "question": "Can a product seller be blamed if they didn't know the manufacturer's identity?",
+    "answer": "Yes, according to Chapter VII, Section 86, if the seller sold a product but the manufacturer's identity is unknown, they can still be liable for any harm caused."
+  },
+  {
+    "question": "Are there any exceptions where a product seller can't be sued for liability?",
+    "answer": "As per Chapter VII, Section 87, a product seller can't be sued if the product was misused or altered at the time of harm."
+  },
+  {
+    "question": "What about the manufacturer's responsibility for warnings?",
+    "answer": "According to Chapter VII, Section 87, if a product was purchased for workplace use and the manufacturer provided warnings to the employer, they can't be held liable for any harm."
+  },
+  {
+    "question": "Can a manufacturer be held responsible if the product was obviously dangerous?",
+    "answer": "No, as stated in Chapter VII, Section 87, a manufacturer isn't liable for failing to warn about dangers that are obvious or commonly known to users."
+  },
+  {
+    "question": "What happens if someone ignores the Central Authority's directions?",
+    "answer": "As per Chapter VII, Section 88, if you fail to comply with any direction from the Central Authority, you could face up to six months in prison or a fine up to twenty lakh rupees, or both."
+  },
+  {
+    "question": "Is there a specific penalty for not following the rules set by the Central Authority?",
+    "answer": "Yes, according to Chapter VII, Section 88, the penalty for not complying with the Central Authority's directions can include imprisonment for up to six months or a fine that can go up to twenty lakh rupees."
+  },
+  {
+    "question": "Can I get both jail time and a fine for not following the Central Authority's orders?",
+    "answer": "Absolutely! As per Chapter VII, Section 88, if you ignore the directions from the Central Authority, you could be punished with both imprisonment and a hefty fine."
+  },
+  {
+    "question": "What sections should I be worried about to avoid penalties?",
+    "answer": "You should pay attention to sections 20 and 21. As per Chapter VII, Section 88, failing to comply with directions under these sections can lead to serious penalties."
+  },
+  {
+    "question": "How serious are the penalties for ignoring Central Authority orders?",
+    "answer": "According to Chapter VII, Section 88, the penalties are quite serious, including the possibility of up to six months in jail or a fine up to twenty lakh rupees, or both, if you donâ€™t comply."
+  },
+  {
+    "question": "What happens if someone ignores the Central Authority's directions?",
+    "answer": "As per Chapter VII, Section 88, if you fail to comply with any direction from the Central Authority, you could face imprisonment for up to six months or a fine that can reach twenty lakh rupees, or both."
+  },
+  {
+    "question": "Is there a specific penalty for not following the rules set by the Central Authority?",
+    "answer": "Yes, according to Chapter VII, Section 88, the penalty for not complying with the Central Authority's directions can include imprisonment for up to six months or a fine of up to twenty lakh rupees."
+  },
+  {
+    "question": "Can I get both jail time and a fine for not following the Central Authority's orders?",
+    "answer": "Absolutely! As per Chapter VII, Section 88, if you ignore the directions from the Central Authority, you could be punished with both imprisonment and a hefty fine."
+  },
+  {
+    "question": "What sections should I be worried about to avoid penalties?",
+    "answer": "You should pay attention to sections 20 and 21. As per Chapter VII, Section 88, failing to comply with directions under these sections can lead to serious penalties."
+  },
+  {
+    "question": "How serious are the penalties for ignoring Central Authority orders?",
+    "answer": "According to Chapter VII, Section 88, the penalties are quite serious, including the possibility of up to six months in jail or a fine up to twenty lakh rupees, or both, if you donâ€™t comply."
+  },
+  {
+    "question": "What happens if a manufacturer makes a false or misleading advertisement?",
+    "answer": "As per Chapter VII, Section 89, if a manufacturer or service provider causes a false or misleading advertisement that harms consumers, they could face imprisonment for up to two years and a fine of up to ten lakh rupees. For subsequent offenses, the punishment can increase to five years in prison and a fine of up to fifty lakh rupees."
+  },
+  {
+    "question": "Are there different penalties for repeat offenders of misleading advertisements?",
+    "answer": "Yes, according to Chapter VII, Section 89, repeat offenders of false or misleading advertisements can face harsher penalties, including imprisonment for up to five years and a fine up to fifty lakh rupees."
+  },
+  {
+    "question": "How serious are the consequences for making misleading ads?",
+    "answer": "The consequences are quite serious. As per Chapter VII, Section 89, the initial offense can lead to up to two years in prison and a fine, escalating for repeat offenses."
+  },
+  {
+    "question": "What are the penalties for manufacturing or selling adulterated products?",
+    "answer": "According to Chapter VII, Section 90, the penalties vary based on the outcome: if thereâ€™s no injury, up to six months in prison and a fine of one lakh rupees; for injuries not amounting to grievous hurt, up to one year and three lakh rupees; for grievous hurt, up to seven years and five lakh rupees; and for causing death, a minimum of seven years up to life imprisonment and a fine of at least ten lakh rupees."
+  },
+  {
+    "question": "What happens if someone dies due to adulterated products?",
+    "answer": "As per Chapter VII, Section 90, if a consumer dies due to adulterated products, the offender faces a minimum of seven years in prison, potentially extending to life imprisonment, along with a fine of at least ten lakh rupees."
+  },
+  {
+    "question": "What are the consequences for injuries resulting from adulterated products?",
+    "answer": "The consequences depend on the severity of the injury: for grievous hurt, the penalty can be up to seven years in prison and a fine of five lakh rupees; for lesser injuries, it can be up to one year and three lakh rupees, as stated in Chapter VII, Section 90."
+  },
+  {
+    "question": "What is considered an 'adulterant' in these cases?",
+    "answer": "According to Chapter VII, Section 90, an 'adulterant' refers to any material that makes a product unsafe. This includes any extraneous matter used in the product."
+  },
+  {
+    "question": "What are the penalties for manufacturing or selling spurious goods?",
+    "answer": "As per Chapter VII, Section 91, if someone manufactures, sells, or distributes spurious goods, they face different penalties: if it causes injury not amounting to grievous hurt, the punishment can be up to one year in prison and a fine of three lakh rupees; for causing grievous hurt, it can go up to seven years in prison and a fine of five lakh rupees; and if it results in a consumer's death, the punishment is a minimum of seven years to life imprisonment and a fine of at least ten lakh rupees."
+  },
+  {
+    "question": "What happens if spurious goods lead to a consumer's death?",
+    "answer": "According to Chapter VII, Section 91, if spurious goods cause the death of a consumer, the responsible person faces a minimum of seven years in prison, which can extend to life imprisonment, along with a fine of at least ten lakh rupees."
+  },
+  {
+    "question": "What constitutes grievous hurt in the context of spurious goods?",
+    "answer": "As per Chapter VII, Section 91, causing grievous hurt with spurious goods can result in imprisonment for up to seven years and a fine of five lakh rupees."
+  },
+  {
+    "question": "Are the offenses related to grievous hurt and death serious?",
+    "answer": "Yes, offenses that result in grievous hurt or death due to spurious goods are considered serious. As stated in Chapter VII, Section 91, they are classified as cognizable and non-bailable, meaning the police can arrest without a warrant, and the offender may not easily get bail."
+  },
+  {
+    "question": "Can a license be suspended for offenses involving spurious goods?",
+    "answer": "Yes, under Chapter VII, Section 91, if a person is convicted for the first time for manufacturing or selling spurious goods, the court may suspend their license for up to two years. For second or subsequent convictions, the court can cancel the license."
+  },
+  {
+    "question": "Who can file a complaint for offenses under sections 88 and 89?",
+    "answer": "As per Chapter VII, Section 92, a competent court can only take cognizance of offenses under sections 88 and 89 if a complaint is filed by the Central Authority or any officer authorized by it."
+  },
+  {
+    "question": "What constitutes a vexatious search under section 93?",
+    "answer": "According to Chapter VII, Section 93, a vexatious search occurs when the Director General or any officer searches premises or seizes documents without reasonable grounds. Such actions can lead to punishment."
+  },
+  {
+    "question": "What are the penalties for conducting a vexatious search?",
+    "answer": "As per Chapter VII, Section 93, if an officer conducts a vexatious search or seizure without reasonable grounds, they can face imprisonment for up to one year, a fine of ten thousand rupees, or both."
+  },
+  {
+    "question": "What happens if an officer knows there are no grounds for a search?",
+    "answer": "Under Chapter VII, Section 93, if an officer knows that there are no reasonable grounds for a search and still conducts it, they can be penalized for their actions, highlighting the seriousness of misuse of authority."
+  },
+  {
+    "question": "What measures can the Central Government take to prevent unfair trade practices in e-commerce?",
+    "answer": "As per Chapter VIII, Section 94, the Central Government is empowered to take measures to prevent unfair trade practices in e-commerce and direct selling, aimed at protecting the rights and interests of consumers."
+  },
+  {
+    "question": "Who qualifies as a public servant under section 95?",
+    "answer": "According to Chapter VIII, Section 95, the Presidents and members of the District Commission, State Commission, National Commission, and various officials of the Central Authority are deemed public servants under section 21 of the Indian Penal Code."
+  },
+  {
+    "question": "What roles are considered public servants under section 95?",
+    "answer": "As stated in Chapter VIII, Section 95, roles such as the Chief Commissioner, Commissioner of the Central Authority, Director General, and various directors and officers working under this Act are recognized as public servants."
+  },
+  {
+    "question": "What is the significance of being deemed a public servant for these officials?",
+    "answer": "Being classified as public servants under Chapter VIII, Section 95, means these officials are accountable under the law and must act in accordance with their duties as prescribed by this Act, enhancing consumer protection."
+  },
+  {
+    "question": "Who qualifies as a public servant under section 95?",
+    "answer": "As per Chapter VIII, Section 95, the Presidents and members of the District Commission, State Commission, National Commission, and various officials of the Central Authority are deemed public servants under section 21 of the Indian Penal Code."
+  },
+  {
+    "question": "What roles are considered public servants under section 95?",
+    "answer": "According to Chapter VIII, Section 95, roles such as the Chief Commissioner, Commissioner of the Central Authority, Director General, and various directors and officers working under this Act are recognized as public servants."
+  },
+  {
+    "question": "What is the significance of being deemed a public servant for these officials?",
+    "answer": "Being classified as public servants under Chapter VIII, Section 95, means these officials are accountable under the law and must act in accordance with their duties as prescribed by this Act, enhancing consumer protection."
+  },
+  {
+    "question": "Can offences under sections 88 and 89 be compounded?",
+    "answer": "As per Chapter VIII, Section 96, offences punishable under sections 88 and 89 may be compounded before or after prosecution by paying a prescribed amount, subject to court approval."
+  },
+  {
+    "question": "What is the maximum amount for compounding an offence under section 96?",
+    "answer": "According to Chapter VIII, Section 96, the compounding sum cannot exceed the maximum fine that could be imposed for the offence in question."
+  },
+  {
+    "question": "What happens if an offence is compounded under section 96?",
+    "answer": "As stated in Chapter VIII, Section 96, once an offence is compounded, no further legal proceedings can be taken against the offender for that specific offence."
+  },
+  {
+    "question": "Is there a time limit on compounding for repeat offences under section 96?",
+    "answer": "Under Chapter VIII, Section 96, if a person commits the same or similar offence within three years of compounding a previous offence, they cannot compound again for the new offence."
+  },
+  {
+    "question": "How are penalties credited according to section 97?",
+    "answer": "As per Chapter VIII, Section 97, penalties collected under section 21 and amounts collected under section 96 are to be credited to a fund that will be prescribed."
+  },
+  {
+    "question": "Are officials protected when acting in good faith under section 98?",
+    "answer": "According to Chapter VIII, Section 98, Presidents, members of various Commissions, and other officials are protected from lawsuits or legal actions for any acts done in good faith while performing their duties under this Act."
+  },
+  {
+    "question": "What does good faith protection mean in section 98?",
+    "answer": "As stated in Chapter VIII, Section 98, good faith protection means that officials acting honestly and within the scope of their authority cannot be held liable for actions taken while performing their duties."
+  },
+  {
+    "question": "What authority does the Central Government have under section 99?",
+    "answer": "Per Chapter VIII, Section 99, the Central Government can issue written directions to the Central Authority regarding policy matters, and the Central Authority must comply."
+  },
+  {
+    "question": "Does the Central Authority have a say in the directions given by the Central Government under section 99?",
+    "answer": "As per Chapter VIII, Section 99, the Central Authority should be given an opportunity to express its views before the Central Government issues directions, as much as possible."
+  },
+  {
+    "question": "What is the final authority on policy questions under section 99?",
+    "answer": "According to Chapter VIII, Section 99, the Central Government's decision on whether a question is a policy matter is final."
+  },
+  {
+    "question": "Does this Act override other laws according to section 100?",
+    "answer": "As per Chapter VIII, Section 100, the provisions of this Act are additional and do not override any existing laws currently in force."
+  },
+  {
+    "question": "What powers does the Central Government have under section 101?",
+    "answer": "According to Chapter VIII, Section 101, the Central Government can make rules through notifications to implement the provisions of this Act."
+  },
+  {
+    "question": "Can the Central Government's rules under section 101 cover various aspects?",
+    "answer": "As stated in Chapter VIII, Section 101, the rules made by the Central Government can address a wide range of matters, including the qualifications for appointments, the manner of issuing bills or receipts, and the fees for filing complaints."
+  },
+  {
+    "question": "What are some specific areas the rules can cover as per section 101?",
+    "answer": "As per Chapter VIII, Section 101, specific areas the rules can cover include the appointment procedures for officials, the process for filing complaints, and the jurisdiction of the District and State Commissions."
+  },
+  {
+    "question": "What can the Central Government do according to section 101?",
+    "answer": "As per Chapter VIII, Section 101, the Central Government has the authority to make rules through notifications to implement the provisions of this Act."
+  },
+  {
+    "question": "What areas can these rules cover under section 101?",
+    "answer": "As stated in Chapter VIII, Section 101, the rules can cover various aspects, such as the qualifications for appointments, procedures for filing complaints, and the functioning of the Central and State Commissions."
+  },
+  {
+    "question": "What specific provisions might the rules include as per section 101?",
+    "answer": "According to Chapter VIII, Section 101, specific provisions may include the number of officials in the Central Council, the manner of issuing receipts, and the qualifications for appointments of key positions like Chief Commissioner."
+  },
+  {
+    "question": "Can the rules set by the Central Government include measures for e-commerce?",
+    "answer": "As per Chapter VIII, Section 101, the rules may also include measures to prevent unfair trade practices in e-commerce and direct selling."
+  },
+  {
+    "question": "What can the State Governments do according to section 102?",
+    "answer": "As per Chapter VIII, Section 102, the State Governments have the authority to make rules through notifications to implement the provisions of this Act."
+  },
+  {
+    "question": "Can the Central Government influence the rules made by State Governments under section 102?",
+    "answer": "As stated in Chapter VIII, Section 102, the Central Government can frame model rules for matters where State Governments can make rules, which will apply until the State makes its own rules."
+  },
+  {
+    "question": "What areas can the rules made by State Governments cover under section 102?",
+    "answer": "According to Chapter VIII, Section 102, the rules can cover various matters, including the number of members in councils, procedures for meetings, and salaries of officials in District and State Commissions."
+  },
+  {
+    "question": "Are there specific provisions mentioned in section 102 for State Governments?",
+    "answer": "As per Chapter VIII, Section 102, specific provisions may include the manner of authenticating goods sampled, the form for furnishing information to the State Government, and the structure of consumer mediation cells."
+  },
+  {
+    "question": "What powers does the National Commission have under section 103?",
+    "answer": "As per Chapter VIII, Section 103, the National Commission can make regulations with the Central Government's approval, provided these regulations align with the Act to ensure its effective implementation."
+  },
+  {
+    "question": "What areas can the regulations made by the National Commission cover under section 103?",
+    "answer": "As stated in Chapter VIII, Section 103, the regulations may cover costs for adjournments by District, State, or National Commissions, maintenance of information by consumer mediation cells, and qualifications for mediators, among other matters."
+  },
+  {
+    "question": "What is required for the National Commission to make regulations under section 103?",
+    "answer": "As per Chapter VIII, Section 103, the National Commission needs prior approval from the Central Government to make regulations."
+  },
+  {
+    "question": "Can the National Commission address other matters through regulations under section 103?",
+    "answer": "As stated in Chapter VIII, Section 103, the National Commission can make regulations for any other matter necessary for the effective implementation of the Act."
+  },
+  {
+    "question": "What powers does the Central Authority have under section 104?",
+    "answer": "As per Chapter VIII, Section 104, the Central Authority can make regulations with the prior approval of the Central Government to implement the provisions of this Act."
+  },
+  {
+    "question": "What specific matters can the Central Authority regulate under section 104?",
+    "answer": "As stated in Chapter VIII, Section 104, the regulations may cover the procedure for engaging experts, the transaction of business by the Chief Commissioner, and the submission of inquiries by the Director-General, among other matters."
+  },
+  {
+    "question": "What is the requirement for laying rules and regulations before Parliament as per section 105?",
+    "answer": "As per Chapter VIII, Section 105, all rules and regulations made under this Act must be laid before each House of Parliament for thirty days while in session, allowing both Houses to modify or annul them if necessary."
+  },
+  {
+    "question": "What happens if both Houses of Parliament agree on modifications to a rule or regulation under section 105?",
+    "answer": "As stated in Chapter VIII, Section 105, if both Houses agree to modify or annul a rule or regulation, it shall not affect the validity of actions taken under that rule or regulation before the modification."
+  },
+  {
+    "question": "What is the requirement for State Government rules under section 105?",
+    "answer": "As per Chapter VIII, Section 105, every rule made by a State Government under this Act must also be laid before the State Legislature after it is made."
+  },
+  {
+    "question": "What does section 106 state about removing difficulties in implementing the Act?",
+    "answer": "As per Chapter VIII, Section 106, if any difficulties arise in implementing the provisions of this Act, the Central Government can issue orders in the Official Gazette to address those difficulties, as long as they are consistent with the Act."
+  },
+  {
+    "question": "Is there a time limit for the Central Government to remove difficulties as per section 106?",
+    "answer": "As stated in Chapter VIII, Section 106, the Central Government can only issue such orders within two years from the commencement of this Act."
+  },
+  {
+    "question": "What is the significance of section 107 regarding previous consumer protection legislation?",
+    "answer": "As per Chapter VIII, Section 107, the Consumer Protection Act of 1986 is repealed, but any actions taken under that Act will be considered valid if they align with the new provisions of this Act."
+  },
+  {
+    "question": "How does section 107 ensure continuity after the repeal of the Consumer Protection Act, 1986?",
+    "answer": "As stated in Chapter VIII, Section 107, even though the previous Act is repealed, actions taken under it will still hold validity as long as they do not conflict with the new Act's provisions."
+  },
+  {
+    "question": "What does section 107 say about the General Clauses Act, 1897?",
+    "answer": "As per Chapter VIII, Section 107, the specific provisions mentioned do not affect the general application of Section 6 of the General Clauses Act, 1897, concerning the impact of repeals."
+  }
+]

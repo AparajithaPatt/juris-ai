@@ -1,0 +1,158 @@
+[
+ {
+  "id": "note-consumer",
+  "question": "Who counts as a consumer under the Consumer Protection Act, 2019?",
+  "answer": "Under Section 2(7), a consumer is a person who buys goods or hires or avails of services for consideration (paid, promised, partly paid or under a deferred payment plan), including any user of those goods or services with the buyer's approval. It does not include a person who buys goods for resale or for a commercial purpose. Buying or hiring includes offline and online transactions, teleshopping, direct selling and multi-level marketing. Goods bought and used only to earn a livelihood through self-employment are not treated as a commercial purpose.",
+  "section": 2,
+  "chapter": "I",
+  "origin": "summary of the Act written for JURIS.AI (2026)",
+  "source": {
+   "label": "Consumer Protection Act, 2019 — India Code",
+   "url": "https://www.indiacode.nic.in/bitstream/123456789/18964/1/cpa.pdf"
+  }
+ },
+ {
+  "id": "note-rights",
+  "question": "What are consumer rights under the Act?",
+  "answer": "Section 2(9) lists six consumer rights: (i) to be protected against marketing of goods, products or services that are hazardous to life and property; (ii) to be informed about the quality, quantity, potency, purity, standard and price of goods, products or services; (iii) to be assured, wherever possible, access to a variety of goods, products or services at competitive prices; (iv) to be heard and assured that consumers' interests will receive due consideration at appropriate fora; (v) to seek redressal against unfair or restrictive trade practices or unscrupulous exploitation; and (vi) to consumer awareness.",
+  "section": 2,
+  "chapter": "I",
+  "origin": "summary of the Act written for JURIS.AI (2026)",
+  "source": {
+   "label": "Consumer Protection Act, 2019 — India Code",
+   "url": "https://www.indiacode.nic.in/bitstream/123456789/18964/1/cpa.pdf"
+  }
+ },
+ {
+  "id": "note-complaint",
+  "question": "What can I file a consumer complaint about?",
+  "answer": "A complaint under Section 2(6) can allege, among other things: an unfair or restrictive trade practice; defective goods; deficiency in services; being charged more than the price fixed by law, displayed on the goods or packaging, or agreed between the parties; the sale of goods or services that are hazardous to life and safety; a claim for product liability against a manufacturer, seller or service provider; or an unfair contract.",
+  "section": 2,
+  "chapter": "I",
+  "origin": "summary of the Act written for JURIS.AI (2026)",
+  "source": {
+   "label": "Consumer Protection Act, 2019 — India Code",
+   "url": "https://www.indiacode.nic.in/bitstream/123456789/18964/1/cpa.pdf"
+  }
+ },
+ {
+  "id": "note-jurisdiction",
+  "question": "Which consumer commission should I approach — District, State or National? What are the pecuniary limits?",
+  "answer": "It depends on the value of the goods or services paid as consideration (not the compensation you claim). Under the Consumer Protection (Jurisdiction of the District Commission, the State Commission and the National Commission) Rules, 2021, notified on 30 December 2021: the District Commission hears complaints up to ₹50 lakh; the State Commission hears complaints above ₹50 lakh and up to ₹2 crore; the National Commission hears complaints above ₹2 crore. These Rules replaced the original limits in Sections 34, 47 and 58 of the Act (₹1 crore, ₹10 crore and above ₹10 crore).",
+  "section": 34,
+  "chapter": "IV",
+  "origin": "current rules, verified December 2026",
+  "source": {
+   "label": "PIB: Pecuniary jurisdiction of consumer commissions revised (2021)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1786342"
+  }
+ },
+ {
+  "id": "note-where",
+  "question": "Where can I file a consumer complaint? Can I file it in my own city?",
+  "answer": "Under Section 34(2) (and the matching provisions for the State Commission), a complaint can be filed with the commission within whose local limits: the opposite party ordinarily resides, carries on business, has a branch office or personally works for gain; or the cause of action arose, wholly or in part; or the complainant resides or personally works for gain. So you can usually file where you live. Under Section 35(1), a complaint can also be filed electronically.",
+  "section": 34,
+  "chapter": "IV",
+  "origin": "summary of the Act written for JURIS.AI (2026)",
+  "source": {
+   "label": "Consumer Protection Act, 2019 — India Code",
+   "url": "https://www.indiacode.nic.in/bitstream/123456789/18964/1/cpa.pdf"
+  }
+ },
+ {
+  "id": "note-who-files",
+  "question": "Who can file a consumer complaint?",
+  "answer": "Under Section 35(1), a complaint can be filed with the District Commission by: the consumer to whom the goods were sold or the service was provided (or who alleges an unfair trade practice about them); any recognised consumer association, whether or not the consumer is a member; one or more consumers on behalf of many consumers with the same interest, with the commission's permission; or the Central Government, the Central Authority or the State Government. The definition of \"complainant\" in Section 2(5) also covers the legal heir or representative of a consumer who has died, and the parent or legal guardian of a consumer who is a minor.",
+  "section": 35,
+  "chapter": "IV",
+  "origin": "summary of the Act written for JURIS.AI (2026)",
+  "source": {
+   "label": "Consumer Protection Act, 2019 — India Code",
+   "url": "https://www.indiacode.nic.in/bitstream/123456789/18964/1/cpa.pdf"
+  }
+ },
+ {
+  "id": "note-fee",
+  "question": "How much is the fee to file a consumer complaint?",
+  "answer": "Under Rule 7 of the Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020, there is no fee where the value of goods or services paid as consideration is up to ₹5 lakh. Above that, the fee rises in steps: ₹200 (above ₹5 lakh to ₹10 lakh), ₹400 (to ₹20 lakh), ₹1,000 (to ₹50 lakh), ₹2,000 (to ₹1 crore), ₹2,500 (to ₹2 crore), and higher amounts for larger claims, up to ₹7,500.",
+  "section": 35,
+  "chapter": "IV",
+  "origin": "current rules, verified December 2026",
+  "source": {
+   "label": "Consumer Protection (CDRC) Rules, 2020 — Rule 7",
+   "url": "https://taxguru.in/corporate-law/consumer-protection-consumer-disputes-redressal-commissions-rules-2020.html"
+  }
+ },
+ {
+  "id": "note-online-filing",
+  "question": "How do I file a consumer complaint online?",
+  "answer": "Consumer complaints can be filed online on the e-Jagriti portal (e-jagriti.gov.in), run by the Department of Consumer Affairs. Since 1 January 2025 it has been operational for the District, State and National Commissions and brings together the earlier systems such as e-Daakhil and CONFONET: you can register, file a complaint, pay the fee, upload documents, attend hearings by video and track the case. Section 35(1) of the Act allows complaints to be filed electronically.",
+  "section": 35,
+  "chapter": "IV",
+  "origin": "current practice, verified December 2026",
+  "source": {
+   "label": "e-Jagriti portal",
+   "url": "https://e-jagriti.gov.in"
+  }
+ },
+ {
+  "id": "note-helpline",
+  "question": "Is there a helpline to resolve a consumer complaint before going to a commission?",
+  "answer": "Yes. The National Consumer Helpline (NCH) handles grievances at the pre-litigation stage: call the toll-free number 1915, message 8800001915 on WhatsApp, or register on consumerhelpline.gov.in or the UMANG / NCH app. It works in 17 languages and forwards complaints to companies that have partnered with it. It is not a court; if the issue is not resolved you can still file a complaint with the appropriate consumer commission.",
+  "section": null,
+  "chapter": null,
+  "origin": "current practice, verified December 2026",
+  "source": {
+   "label": "National Consumer Helpline",
+   "url": "https://consumerhelpline.gov.in"
+  }
+ },
+ {
+  "id": "note-timeline",
+  "question": "How long does a consumer commission take to decide a complaint?",
+  "answer": "Under Section 38(7), every complaint should be disposed of as expeditiously as possible, and an attempt made to decide it within three months from the date the opposite party receives notice where the complaint does not need analysis or testing of goods, and within five months where it does. In practice, many cases take longer.",
+  "section": 38,
+  "chapter": "IV",
+  "origin": "summary of the Act written for JURIS.AI (2026)",
+  "source": {
+   "label": "Consumer Protection Act, 2019 — India Code",
+   "url": "https://www.indiacode.nic.in/bitstream/123456789/18964/1/cpa.pdf"
+  }
+ },
+ {
+  "id": "note-mediation-referral",
+  "question": "Can a consumer complaint be settled through mediation?",
+  "answer": "Yes. Under Section 37, at the first hearing (or at any later stage) if the commission thinks there are elements of a settlement acceptable to the parties, it may, with their written consent, refer the dispute to mediation through the consumer mediation cell attached to the commission. Chapter V (Sections 74–81) sets out how mediation works.",
+  "section": 37,
+  "chapter": "IV",
+  "origin": "summary of the Act written for JURIS.AI (2026)",
+  "source": {
+   "label": "Consumer Protection Act, 2019 — India Code",
+   "url": "https://www.indiacode.nic.in/bitstream/123456789/18964/1/cpa.pdf"
+  }
+ },
+ {
+  "id": "note-ccpa",
+  "question": "What is the Central Consumer Protection Authority (CCPA)?",
+  "answer": "Section 10 establishes the Central Consumer Protection Authority (the Central Authority) to regulate matters relating to violation of consumer rights, unfair trade practices and false or misleading advertisements, and to promote, protect and enforce the rights of consumers as a class. Under Section 18 it can inquire into violations, file complaints, and issue safety notices; under Section 20 it can order recalls of unsafe goods and refunds. Under Section 21 it can direct a trader, manufacturer, endorser, advertiser or publisher to stop or modify a false or misleading advertisement, impose a penalty of up to ₹10 lakh on a manufacturer or endorser (up to ₹50 lakh for each subsequent contravention), and bar an endorser from endorsing for up to one year (up to three years for subsequent contraventions).",
+  "section": 10,
+  "chapter": "III",
+  "origin": "summary of the Act written for JURIS.AI (2026)",
+  "source": {
+   "label": "Consumer Protection Act, 2019 — India Code",
+   "url": "https://www.indiacode.nic.in/bitstream/123456789/18964/1/cpa.pdf"
+  }
+ },
+ {
+  "id": "note-district",
+  "question": "What is the District Commission and who sits on it?",
+  "answer": "Section 28 requires each State Government to set up a District Consumer Disputes Redressal Commission (the District Commission) in each district, and allows more than one in a district. Under Section 28(2) it consists of a President and not less than two members (the maximum number is prescribed in consultation with the Central Government). It is the first forum for most consumer complaints.",
+  "section": 28,
+  "chapter": "IV",
+  "origin": "summary of the Act written for JURIS.AI (2026)",
+  "source": {
+   "label": "Consumer Protection Act, 2019 — India Code",
+   "url": "https://www.indiacode.nic.in/bitstream/123456789/18964/1/cpa.pdf"
+  }
+ }
+]

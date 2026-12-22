@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JURIS.AI — Consumer Protection Act, 2019 in plain language</title>
+  <meta name="description" content="Ask questions about India's Consumer Protection Act, 2019 and get plain-language answers that cite the exact sections.">
+  <link rel="icon" href="img/juris.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="side" id="side">
+      <div class="brand">
+        <img src="img/juris.jpg" alt="" class="brand-avatar">
+        <div>
+          <h1>JURIS<span>.AI</span></h1>
+          <p class="tag">Your guide to the Consumer Protection Act, 2019</p>
+        </div>
+      </div>
+
+      <div class="status" id="status"><span class="dot"></span><span id="status-text">Connecting…</span></div>
+
+      <label class="field" id="lang-field" hidden>
+        <span>Answer language</span>
+        <select id="lang"></select>
+      </label>
+
+      <section class="card help">
+        <h2>Need help with a real complaint?</h2>
+        <p><strong>National Consumer Helpline</strong><br>Call <a href="tel:1915">1915</a> · WhatsApp 8800001915</p>
+        <p>File online at <a href="https://e-jagriti.gov.in" target="_blank" rel="noopener">e-Jagriti</a></p>
+      </section>
+
+      <button class="link-btn" id="how-btn" type="button">How JURIS works →</button>
+
+      <p class="disclaimer">JURIS explains the law in general terms. It is not legal advice and can make mistakes — check the cited sections, and talk to a lawyer about your specific case.</p>
+    </aside>
+
+    <main class="chat">
+      <header class="topbar">
+        <button class="icon-btn menu" id="menu-btn" aria-label="Show information panel" type="button">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div class="topbar-title">Consumer Protection Act, 2019 <span>· India</span></div>
+        <button class="link-btn small" id="new-btn" type="button">New chat</button>
+      </header>
+
+      <div class="messages" id="messages" aria-live="polite"></div>
+
+      <form class="composer" id="composer">
+        <textarea id="input" rows="1" maxlength="1000" placeholder="Describe your problem or ask about a section…" aria-label="Your question"></textarea>
+        <button class="icon-btn mic" id="mic" type="button" aria-label="Speak your question" hidden>
+          <svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+        </button>
+        <button class="send" id="send" type="submit" aria-label="Send">
+          <svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </main>
+
+    <aside class="source-panel" id="source-panel" aria-hidden="true">
+      <div class="source-head">
+        <span class="source-kind" id="source-kind"></span>
+        <button class="icon-btn" id="source-close" aria-label="Close source" type="button">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <h3 id="source-title"></h3>
+      <div class="source-body" id="source-body"></div>
+      <a class="source-link" id="source-link" target="_blank" rel="noopener"></a>
+    </aside>
+  </div>
+
+  <dialog id="how">
+    <form method="dialog" class="how">
+      <h2>How JURIS works</h2>
+      <ol class="pipeline">
+        <li><b>You ask</b> in everyday words — typed or spoken.</li>
+        <li><b>Search</b> 340 passages: the full text of the Act (107 sections, chunked), 176 plain-language Q&amp;A explanations from the original thesis dataset, and notes on rules that changed after 2019. Keyword search (BM25) and meaning-based search (word embeddings) are combined.</li>
+        <li><b>Ground</b>: the top passages are numbered and handed to a language model with strict instructions to answer only from them and cite them.</li>
+        <li><b>Answer</b> in plain language with citations you can open, so every claim can be checked against the Act.</li>
+      </ol>
+      <p>If no AI model is available, JURIS still answers by showing the closest explanation and the matching section of the Act.</p>
+      <p class="muted">Built from the research paper <a href="https://ijcrt.org/fulltext.php?paper=IJCRTBG02015" target="_blank" rel="noopener">“JURIS.AI: A Legal Assistant for Understanding the Consumer Protection Act, 2019”</a> (IJCRT, 2025) by Adithya Vikas A, Aparajitha P, Aravindhan S S and R. K. Kapilavani.</p>
+      <button class="primary" value="close">Got it</button>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

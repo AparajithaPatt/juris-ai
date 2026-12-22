@@ -1,0 +1,17 @@
+# Render Blueprint: New + → Blueprint → pick this repo.
+services:
+  - type: web
+    name: juris-ai
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    envVars:
+      - key: OPENAI_API_KEY        # Groq (or any OpenAI-compatible) key; leave empty for search-only mode
+        sync: false
+      - key: OPENAI_BASE_URL
+        value: https://api.groq.com/openai/v1
+      - key: LLM_MODELS
+        value: openai/gpt-oss-120b,qwen/qwen3.6-27b,openai/gpt-oss-20b
+      - key: CHAT_RATE_PER_MINUTE
+        value: "15"

@@ -1,0 +1,7 @@
+fastapi>=0.115,<1
+uvicorn>=0.30
+httpx>=0.27
+numpy>=1.26
+wordllama==0.4.0.post1
+# wordllama 0.4 needs the pre-1.0 tokenizers API
+tokenizers>=0.20,<0.22

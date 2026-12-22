@@ -1,0 +1,15 @@
+# Optional: pings the free Render server so the first visitor doesn't wait ~1 minute for it to wake.
+# Set a repository variable JURIS_URL (Settings → Secrets and variables → Actions → Variables),
+# e.g. https://juris-ai.onrender.com
+name: Keep alive
+on:
+  schedule:
+    - cron: "*/14 2-18 * * *"   # every 14 minutes, 07:30–00:00 IST
+  workflow_dispatch:
+
+jobs:
+  ping:
+    if: ${{ vars.JURIS_URL != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -fsS --max-time 90 "${{ vars.JURIS_URL }}/api/health" || true

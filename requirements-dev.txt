@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8
+pypdf>=4      # scripts/ingest_act.py
+ruff>=0.6

@@ -1,0 +1,16 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+# local working files
+pdfs/
+ocr/
+shots/
+
+# raw uploads and scratch
+src/
+wl-src/
+sh.txt
